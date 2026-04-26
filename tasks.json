@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1-init",
+    "content": "Initialize React project with Vite and React Router.",
+    "status": "pending"
+  },
+  {
+    "content": "Implement global components (Navigation, Footer, WhatsAppButton).",
+    "id": "2-components",
+    "status": "pending"
+  },
+  {
+    "status": "pending",
+    "content": "Implement pages (Home, Services, Gallery, PoolPlaster, Contact).",
+    "id": "3-pages"
+  },
+  {
+    "status": "pending",
+    "content": "Apply styling and assets.",
+    "id": "4-styling"
+  },
+  {
+    "content": "Connect contact form and verify functionality.",
+    "id": "5-integration",
+    "status": "pending"
+  }
+]
